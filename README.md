@@ -39,7 +39,7 @@ O instalador ainda não é assinado digitalmente, então o Windows pode mostrar
 
 Se preferir não instalar, baixe a
 [versão portátil](https://github.com/flipeip/shianbox-releases/releases/latest/download/Shianbox-win-Portable.zip),
-extraia a pasta e abra o `Shianbox.exe`.
+extraia a pasta e abra o `shianbox.exe`.
 
 ## Atualizações
 
