@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="icon.png" width="128" alt="Shianbox">
+</p>
+
 # Shianbox
 
 Launcher de Minecraft opinionado, feito para ser fácil de usar, tanto para
